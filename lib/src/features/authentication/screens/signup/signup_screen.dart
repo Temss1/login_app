@@ -14,7 +14,7 @@ class SignupScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final controller = Get.put(SignUpController());
-    final _formKey = GlobalKey<FormState>();
+    final formKey = GlobalKey<FormState>();
 
     return 
       Scaffold(
@@ -22,7 +22,7 @@ class SignupScreen extends StatelessWidget {
           child: Container(
             padding: EdgeInsets.all(30),
             child: Form(
-              key: _formKey,
+              key: formKey,
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -69,7 +69,7 @@ class SignupScreen extends StatelessWidget {
 
                   OutlinedButton(
                     onPressed: (){
-                      if(_formKey.currentState!.validate()) {
+                      if(formKey.currentState!.validate()) {
                         SignUpController.instance.registerUser(controller.email.text.trim(), controller.password.text.trim());
                       }
                     }, 

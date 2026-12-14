@@ -12,3 +12,5 @@ const String tWelcomeScreenImage = "assets/images/brand_construction.png";
 const String tGoogleLogoImage = "assets/images/google_logo.png";
 
 const String tForgetPasswordImage = "assets/images/forget_password.png";
+
+const String tProfileImage = "assets/images/profile_image.png";

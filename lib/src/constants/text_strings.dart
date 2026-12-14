@@ -64,3 +64,22 @@ const String tDashboardBannerTitle2 = "JAVA";
 const String tDashboardBannerSubTitle1 = "10 Lessons";
 const String tDashboardButton = "View All";
 const String tDashboardTopCourses = "Top Courses";
+
+// Profile screen
+const String tProfile = "Profile";
+const String tEditProfile = "Edit Profile";
+const String tLogoutDialogHeading = "Logout";
+const String tProfileHeading = "Coding with Me";
+const String tProfileSubHeading = "superadmin@gmail.com";
+
+//Menu
+// const String tMenu5 = tLogout;
+const String tMenu1 = "Settings";
+const String tMenu4 = "Information";
+const String tMenu2 = "Billing Details";
+const String tMenu3 = "User Management";
+
+//update profile screen
+const String tDelete = "Delete";
+const String tJoined = "Joined";
+const String tJoinedAt = "10th December 2026";
